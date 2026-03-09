@@ -1,0 +1,42 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy:   #0D1B40;
+  --sky:    #005BA4;
+  --orange: #E86A1A;
+  --slate:  #6B7380;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background: #f0f4f9;
+  color: #1a1a2e;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Leaflet overrides ── */
+.leaflet-container { font-family: 'DM Sans', sans-serif; }
+.leaflet-draw-toolbar a { border-radius: 4px !important; }
+
+/* ── Custom scrollbar ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #f0f4f9; }
+::-webkit-scrollbar-thumb { background: #b0bec5; border-radius: 3px; }
+
+/* ── Tab animation ── */
+.tab-content-enter { opacity: 0; transform: translateY(8px); }
+.tab-content-active { opacity: 1; transform: translateY(0); transition: all 0.25s ease; }
+
+/* ── Airspace zone colors ── */
+.zone-P   { stroke: #C00000; fill: #C00000; fill-opacity: 0.25; }
+.zone-R   { stroke: #FF7F00; fill: #FF7F00; fill-opacity: 0.2; }
+.zone-D   { stroke: #E8C000; fill: #E8C000; fill-opacity: 0.2; }
+.zone-CTR { stroke: #005BA4; fill: #005BA4; fill-opacity: 0.15; }
+.zone-TMA { stroke: #6A1AE8; fill: #6A1AE8; fill-opacity: 0.1; }
+.zone-UAS { stroke: #1AE86A; fill: #1AE86A; fill-opacity: 0.15; }
